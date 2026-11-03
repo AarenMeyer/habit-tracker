@@ -1,6 +1,6 @@
 // Generated at build time by vite.config.ts — caches the whole app so it works offline.
-const CACHE = "habit-tracker-66f281c675a2"
-const PRECACHE = ["./","./apple-touch-icon.png","./assets/index-49KezFCw.js","./assets/index-DaP2JQV4.css","./assets/sql-wasm-browser-C1D_RJuy.wasm","./favicon.svg","./icon-192.png","./icon-512.png","./icons.svg","./index.html","./manifest.webmanifest"]
+const CACHE = "habit-tracker-95b4d8e50db5"
+const PRECACHE = ["./","./apple-touch-icon.png","./assets/index-BBau5AHo.js","./assets/index-BQwPHXFL.css","./assets/sql-wasm-browser-C1D_RJuy.wasm","./favicon.svg","./icon-192.png","./icon-512.png","./icons.svg","./index.html","./manifest.webmanifest"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(PRECACHE)).then(() => self.skipWaiting()))
