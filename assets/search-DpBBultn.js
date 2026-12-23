@@ -1,0 +1,1 @@
+function e(e){return e.toLowerCase().replace(/[^a-z0-9 ]+/g,` `).replace(/\s+/g,` `).trim()}function t(t,n){let r=e(t);return e(n).split(` `).filter(Boolean).every(e=>r.includes(e))}export{e as n,t};
